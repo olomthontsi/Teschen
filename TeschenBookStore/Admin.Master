@@ -1,0 +1,47 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Admin.master.cs" Inherits="TeschenBookStore.Admin" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <style type="text/css">
+        .auto-style1 {
+            width: 474px;
+            height: 474px;
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            
+                <div>
+                    <table style="width:100%;">
+                        <tr>
+                            <td>
+                                <img alt="" class="auto-style1" src="images/Admin.jpg" /></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <asp:Menu ID="Menu1" runat="server">
+                                    <Items>
+                                        <asp:MenuItem NavigateUrl="~/Delete.aspx" Text="Delete" Value="Delete"></asp:MenuItem>
+                                    </Items>
+                                </asp:Menu>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+        </div>
+    </form>
+</body>
+</html>

@@ -1,0 +1,70 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="TeschenBookStore.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title>Teschen BookStore</title>
+    <link rel="icon" type="image/x-icon" href="/image/teschenfavicon.jpg" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <style type="text/css">
+        .auto-style1 {
+            width: 1447px;
+            height: 222px;
+        }
+        .auto-style2 {
+            width: 1514px;
+            height: 374px;
+        }
+        .main {
+            width:90%;
+            margin:auto;
+        }
+        .auto-style3 {
+            font-size: large;
+        }
+        .auto-style4 {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div class="main">
+           
+            <table style="width:100%;">
+                <tr>
+                    <td>
+                        <img alt="" class="auto-style1" src="images/Teschen.png" /></td>
+                </tr>
+                <tr>
+                    <td class="auto-style4"><asp:Menu ID="Menu1" runat="server" ForeColor="Black"  Orientation="Horizontal" OnMenuItemClick="Menu1_MenuItemClick1" CssClass="auto-style3">
+                            <Items>
+                                <asp:MenuItem NavigateUrl="~/Home.aspx" Text="Home" Value="Home"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/AllTitles.aspx" Text="All Titles" Value="All Titles"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/Search.aspx" Text="Search" Value="Search">
+                                </asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/ContactUs.aspx" Text="Contact Us" Value="About Us"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/Language.aspx" Text="Language " Value="Language "></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/FAQ and Contact.aspx" Text="FAQ &amp; Contact" Value="FAQ &amp; Contact"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/AboutUs.aspx" Text="About Us " Value="About Us "></asp:MenuItem>
+                            </Items>
+                            <StaticMenuItemStyle HorizontalPadding="20px" />
+                            <StaticMenuStyle VerticalPadding="20px" />
+                        </asp:Menu>
+                        <asp:Button ID="BtnLogin" runat="server" OnClick="Button1_Click" Text="Login" />
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <img alt="" class="auto-style2" src="images/bannner.png" /></td>
+                </tr>
+
+            </table>
+           <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+    </asp:ContentPlaceHolder>
+        </div>
+    </form>
+</body>
+</html>
